@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+python-multipart
+torch
+torchaudio
+git+https://github.com/SWivid/F5-TTS.git
